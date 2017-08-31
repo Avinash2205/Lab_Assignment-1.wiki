@@ -6,7 +6,7 @@ The class diagram which I have developed depicts the management of the hospital 
 
 # ZenHub Tool Account
 
-If there are any issues in the project, we will create the issues here and label it according to the type of the issue and we can also assign it to someone in the team and set the milestone in it.The milestones has been set accordingly in which the issues have been assigned different labels named bug,enhancement.
+If there are any issues in the project, we will create the issues here and label it according to the type of the issue and we can also assign it to someone in the team and set the milestone in it.The milestones has been set accordingly in which the issues have been assigned different labels named bug,enhancement,duplicate and help wanted.The two issues has been assigned one and then with the other two issues with the two milestone goes on with the third issue with third milestone.
 
 # Wiki Page
 
